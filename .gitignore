@@ -10,18 +10,10 @@ __pycache__/
 venv/
 .venv/
 
-# Outputs
-outputs/
-
 # Datasets
 datasets/
-*.csv
 *.xlsx
-*.zip
 
-# Model files
-*.pth
-*.pt
 
 # System files
 .DS_Store
