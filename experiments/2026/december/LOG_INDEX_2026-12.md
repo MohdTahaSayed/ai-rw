@@ -16,6 +16,7 @@ Project: Comparative study of SFT, RLHF-style (PPO) and GRPO for Windows PE malw
 | 27-28 Dec | `27-12-2026.md` | Reward model (epochs 1 and 2), PPO design and run on DeepSeek, full-validation evaluation of PPO |
 | 28-29 Dec | `29-12-2026.md` | Dataset audit, provenance, and the correction of the class names for codes 1, 2 and 4 |
 | 29-30 Dec | `30-12-2026.md` | Qwen setup checks (data format, no truncation, prompts rebuilt exactly), Qwen SFT baseline on full validation (0.7119 / 0.6797), lost row-level predictions |
+| 30-31 Dec | `31-12-2026.md` | Qwen GRPO and SFT control (250 updates), Drive quota problem and resume, full-validation results for the three Qwen arms |
 
 ## Correction (29 Dec)
 The class names for codes 1, 2 and 4 in all logs up to 27 Dec are wrong: code 1 is Downloader (not RedLineStealer), code 2 is BankingTrojan (not Downloader), code 4 is RedLineStealer (not BankingTrojan). Metrics are unaffected. Details in `29-12-2026.md`.
